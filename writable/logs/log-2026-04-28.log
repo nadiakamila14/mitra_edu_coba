@@ -1,0 +1,98 @@
+DEBUG - 2026-04-28 12:11:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-28 12:13:08 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Admin/listdata.php"
+[Method: GET, Route: admin/listdata]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('Admin/listdata.php')
+ 2 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Admin/listdata', [], true)
+ 3 APPPATH\Controllers\Admin\Listdata.php(23): view('Admin/listdata', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin\Listdata->index()
+ 5 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Listdata))
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\Mitra_Edu _Center\\public\\index.php')
+CRITICAL - 2026-04-28 12:16:20 --> ErrorException: Undefined array key "is_active"
+[Method: GET, Route: admin/listdata]
+in APPPATH\Views\Admin\listadmin.php on line 49.
+ 1 APPPATH\Views\Admin\listadmin.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "is_active"', 'C:\\laragon\\www\\Mitra_Edu _Center\\app\\Views\\Admin\\listadmin.php', 49)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\laragon\\www\\Mitra_Edu _Center\\app\\Views\\Admin\\listadmin.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Admin/listadmin', [], true)
+ 5 APPPATH\Controllers\Admin\Listdata.php(23): view('Admin/listadmin', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin\Listdata->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Listdata))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\Mitra_Edu _Center\\public\\index.php')
+CRITICAL - 2026-04-28 12:20:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "navigasi.php"
+[Method: GET, Route: admin/listdata]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('navigasi.php')
+ 2 SYSTEMPATH\View\View.php(256): CodeIgniter\View\View->render('navigasi', [], true)
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Admin/listadmin', [], true)
+ 4 APPPATH\Controllers\Admin\Listdata.php(23): view('Admin/listadmin', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin\Listdata->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Listdata))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\Mitra_Edu _Center\\public\\index.php')
+CRITICAL - 2026-04-28 12:22:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "navigasi.php"
+[Method: GET, Route: admin/listdata]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('navigasi.php')
+ 2 SYSTEMPATH\View\View.php(256): CodeIgniter\View\View->render('navigasi', [], true)
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Admin/listadmin', [], true)
+ 4 APPPATH\Controllers\Admin\Listdata.php(23): view('Admin/listadmin', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin\Listdata->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Listdata))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\Mitra_Edu _Center\\public\\index.php')
+CRITICAL - 2026-04-28 12:22:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "navigasi.php"
+[Method: GET, Route: admin/listdata]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('navigasi.php')
+ 2 SYSTEMPATH\View\View.php(256): CodeIgniter\View\View->render('navigasi', [], true)
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Admin/listadmin', [], true)
+ 4 APPPATH\Controllers\Admin\Listdata.php(23): view('Admin/listadmin', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin\Listdata->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Listdata))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\Mitra_Edu _Center\\public\\index.php')
+CRITICAL - 2026-04-28 12:36:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "navigasi.php"
+[Method: GET, Route: admin/listdata]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('navigasi.php')
+ 2 SYSTEMPATH\View\View.php(256): CodeIgniter\View\View->render('navigasi', [], true)
+ 3 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('Admin/listadmin', [], true)
+ 4 APPPATH\Controllers\Admin\Listdata.php(23): view('Admin/listadmin', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin\Listdata->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Listdata))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\Mitra_Edu _Center\\public\\index.php')
+CRITICAL - 2026-04-28 12:57:07 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: admin/listdata]
+in APPPATH\Models\Admin\ListdataModel.php on line 20.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\laragon\\www\\Mitra_Edu _Center\\app\\Models\\Admin\\ListdataModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\Admin\\ListdataModel')
+ 3 APPPATH\Controllers\Admin\Listdata.php(14): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\Admin\\ListdataModel')
+ 4 SYSTEMPATH\CodeIgniter.php(921): App\Controllers\Admin\Listdata->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(488): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\laragon\\www\\Mitra_Edu _Center\\public\\index.php')

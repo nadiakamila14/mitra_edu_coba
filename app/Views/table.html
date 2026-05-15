@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartpro Dashboard - Minimalist Pro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] },
+                    colors: {
+                        brand: { light: '#31C5FF', dark: '#0086C7', bg: '#F4F9FF' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body { background-color: #FFFFFF; color: #1E293B; }
+        .btn-brand-stroke {
+            background: linear-gradient(180deg, #31C5FF 0%, #0086C7 100%);
+            border: 1px solid #0086C7;
+        }
+        .thin-border { border: 1px solid #E2E8F0; }
+        .custom-scrollbar::-webkit-scrollbar { height: 5px; width: 5px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 10px; }
+        tr.selected { background-color: #F4F9FF; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed top-0 z-50 w-full bg-white border-b border-slate-100">
+        <div class="px-6 py-3.5 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <button data-drawer-target="main-sidebar" data-drawer-toggle="main-sidebar" class="p-2 text-slate-500 sm:hidden border border-slate-200 rounded-xl">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </button>
+                <span class="text-xl font-extrabold text-brand-dark tracking-tighter">Smartpro<span class="text-brand-light">.ai</span></span>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <button id="userDropdownBtn" data-dropdown-toggle="user-dropdown" class="flex items-center gap-2 px-3 py-1.5 border border-slate-200 rounded-xl hover:bg-slate-50 transition-all">
+                    <img class="w-7 h-7 rounded-lg" src="https://ui-avatars.com/api/?name=Admin&background=F4F9FF&color=0086C7" alt="avatar">
+                    <span class="hidden sm:block text-xs font-bold text-slate-600">My Account</span>
+                    <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
+                </button>
+                <div id="user-dropdown" class="z-50 hidden my-4 text-base list-none bg-white border border-slate-200 rounded-2xl w-44">
+                    <ul class="py-2 px-2">
+                        <li><a href="#" class="block px-3 py-2 text-xs font-bold text-slate-600 hover:bg-brand-bg hover:text-brand-dark rounded-lg">Profile Settings</a></li>
+                        <li><a href="#" class="block px-3 py-2 text-xs font-bold text-red-500 hover:bg-red-50 rounded-lg">Sign out</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <aside id="main-sidebar" class="fixed top-0 left-0 z-40 w-64 h-screen pt-20 transition-transform -translate-x-full bg-white border-r border-slate-100 sm:translate-x-0">
+        <div class="h-full px-4 py-6 overflow-y-auto">
+            <ul class="space-y-2">
+                <li>
+                    <a href="#" class="flex items-center p-3 text-brand-dark bg-brand-bg border border-brand-light/10 rounded-xl font-bold text-sm">
+                        <i class="fa-solid fa-table-list w-5"></i>
+                        <span class="ms-3">Database Leads</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="flex items-center p-3 text-slate-400 hover:bg-slate-50 rounded-xl font-bold text-sm transition-all">
+                        <i class="fa-solid fa-chart-pie w-5"></i>
+                        <span class="ms-3">Analytics</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </aside>
+
+    <div class="p-6 sm:ml-64 pt-28">
+        <div class="max-w-[1200px] mx-auto">
+            
+            <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4 mb-8">
+                <div class="relative w-full lg:w-96">
+                    <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                    <input type="text" id="table-search" class="w-full bg-slate-50 border border-slate-200 rounded-xl pl-10 pr-4 py-2.5 text-sm focus:border-brand-light focus:ring-0" placeholder="Search by name or email...">
+                </div>
+                <div class="flex items-center gap-2 w-full lg:w-auto">
+                    <button id="filterBtn" data-dropdown-toggle="filter-menu" class="flex-1 lg:flex-none flex items-center justify-center gap-2 bg-white border border-slate-200 px-5 py-2.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-50 transition-all">
+                        <i class="fa-solid fa-filter"></i> Filter
+                    </button>
+                    <div id="filter-menu" class="z-10 hidden bg-white border border-slate-200 rounded-2xl w-44 p-3">
+                        <ul class="space-y-2">
+                            <li class="flex items-center gap-2 text-xs font-bold text-slate-600">
+                                <input type="checkbox" class="rounded border-slate-300 text-brand-dark focus:ring-0"> Active Only
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="btn-brand-stroke flex-1 lg:flex-none text-white px-6 py-2.5 rounded-xl font-bold text-xs">
+                        + Add Lead
+                    </button>
+                </div>
+            </div>
+
+            <div class="thin-border rounded-2xl bg-white overflow-hidden">
+                <div class="overflow-x-auto custom-scrollbar">
+                    <table class="w-full text-left" id="leads-table">
+                        <thead class="bg-slate-50/50 border-b border-slate-100 text-[10px] font-extrabold text-slate-400 uppercase tracking-widest">
+                            <tr>
+                                <th class="px-6 py-4 w-4">
+                                    <input type="checkbox" id="checkbox-all" class="w-4 h-4 rounded border-slate-300 text-brand-dark focus:ring-0">
+                                </th>
+                                <th class="px-6 py-4">Lead Details</th>
+                                <th class="px-6 py-4">Quantity</th>
+                                <th class="px-6 py-4">Status</th>
+                                <th class="px-6 py-4 text-center">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-50" id="table-body">
+                            </tbody>
+                    </table>
+                </div>
+
+                <div class="p-6 border-t border-slate-50 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">
+                        Showing <span class="text-slate-900" id="current-count">0</span> Leads
+                    </p>
+                    <div class="flex items-center gap-1">
+                        <button class="w-8 h-8 flex items-center justify-center bg-white border border-slate-200 rounded-lg text-slate-400 hover:bg-slate-50 transition-all">
+                            <i class="fa-solid fa-chevron-left text-[10px]"></i>
+                        </button>
+                        <button class="w-8 h-8 flex items-center justify-center bg-brand-dark text-white rounded-lg font-bold text-[10px]">1</button>
+                        <button class="w-8 h-8 flex items-center justify-center bg-white border border-slate-200 text-slate-400 hover:bg-slate-50 transition-all">
+                            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

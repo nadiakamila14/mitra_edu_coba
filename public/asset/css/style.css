@@ -1,0 +1,120 @@
+
+body { 
+    /* Mengatur gambar menjadi full background */
+    background-image: url('../asset/login.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+}
+
+:root {
+        --background-color: #FFFFFF;
+        --brand-blue: #31C5FF;
+        --brand-gradient: linear-gradient(135deg, #31C5FF 0%, #229ED9 100%);
+    }
+.bg-brand-bg { background-color: #31C5FF; } /* Sesuaikan dengan brand Anda */
+.text-brand-dark { color: #001F3F; } /* Sesuaikan dengan brand Anda *
+/* Gradient Button Styles - Atas ke Bawah */
+.btn-gradient {
+    background: linear-gradient(180deg, #31C5FF 27%, #0086C7 88%);
+    color: white;
+    border: 3px solid #C4EFFF; /* Border biru muda */
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 6px -1px rgba(0, 134, 199, 0.2), 0 2px 4px -1px rgba(0, 134, 199, 0.1);
+}
+
+/* Hover State - Warna Solid seperti image_801bc0.png */
+.btn-gradient:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 134, 199, 0.3), 0 4px 6px -2px rgba(0, 134, 199, 0.15);
+    background: #0086C7; /* Berubah jadi solid */
+    border-color: #BBEAFF;
+}
+
+/* Text Gradient untuk Statistik */
+.text-gradient {
+    background: linear-gradient(90deg, #31C5FF 27%, #0086C7 88%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Swiper Custom Pagination & Navigation */
+.swiper-pagination-bullet-active {
+    background-color: #31C5FF !important;
+    width: 24px !important;
+    border-radius: 8px !important;
+}
+.custom-swiper-button {
+    color: #31C5FF !important;
+    background: white;
+    border-radius: 50%;
+    width: 40px !important;
+    height: 40px !important;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+.custom-swiper-button::after {
+    font-size: 16px !important;
+    font-weight: bold;
+}
+.custom-swiper-button:hover {
+    background: #F4F9FF;
+}
+
+/* Menghindari container slider yang terpotong shadow-nya */
+.swiper {
+    padding-bottom: 3rem !important;
+    padding-top: 1rem !important;
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+}
+
+/* Gla
+*/
+
+/* Error 404 Visual Hierarchy Styles */
+.error-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.error-container {
+    text-align: center;
+    max-width: 600px;
+}
+
+.error-img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin-bottom: 2rem;
+}
+
+.error-title {
+    font-size: 32px;
+    color: #001F3F;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.error-desc {
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 32px;
+}
+
+@media (max-width: 768px) {
+    .error-title {
+        font-size: 28px;
+    }
+    .error-desc {
+        font-size: 14px;
+    }
+}
